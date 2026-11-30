@@ -163,6 +163,11 @@
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap">
     </noscript>
     <style>
+      body {
+        margin: 0;
+        background-color: #F5EEDC;
+        color: #46545A;
+      }
       #seo-static-content {
         max-width: 1200px;
         margin: 0 auto;
@@ -181,9 +186,10 @@
       #seo-static-content blockquote { border-left: 4px solid #168B9F; padding-left: 1rem; margin: 1rem 0; font-style: italic; color: #46545A; }
     </style>
   </head>
-  <body class="bg-white text-gray-800 antialiased font-sans">
-    <div id="root">
-      <!-- Semantic Crawler & SEO Accessible Homepage Content for Search Bots & No-JS Crawlers -->
+  <body class="antialiased font-sans">
+    <div id="root"></div>
+    <noscript>
+      <!-- Semantic Crawler & SEO Accessible Homepage Content for No-JS Browsers & Bots -->
       <div id="seo-static-content">
         <header>
           <nav aria-label="Glavna navigacija">
@@ -372,7 +378,7 @@
           <p>&copy; 2026 Claviro Cleaning. Vse pravice pridržane. Profesionalno čiščenje hotelov, poslovnih prostorov in turističnih nastanitev po vsej Sloveniji.</p>
         </footer>
       </div>
-    </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
