@@ -71,10 +71,10 @@ export default function Home() {
     '@graph': [
       {
         '@type': 'WebPage',
-        name: 'Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov v Sloveniji',
+        name: 'Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov',
         url: 'https://www.williamscleaning.si/',
         description:
-          'Claviro Cleaning zagotavlja profesionalno čiščenje hotelov, sobarice za hotele, podizvajalske storitve čiščenja in čiščenje poslovnih prostorov po vsej Sloveniji.',
+          'Claviro Cleaning nudi profesionalno čiščenje hotelov, hotelsko gospodinjstvo, podizvajalske storitve in čiščenje poslovnih prostorov po Sloveniji.',
         inLanguage: 'sl'
       },
       {
@@ -94,8 +94,8 @@ export default function Home() {
   return (
     <div className="home-page">
       <SEO
-        title="Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov v Sloveniji"
-        description="Claviro Cleaning zagotavlja profesionalno čiščenje hotelov, sobarice za hotele, podizvajalske storitve čiščenja in čiščenje poslovnih prostorov po vsej Sloveniji."
+        title="Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov"
+        description="Claviro Cleaning nudi profesionalno čiščenje hotelov, hotelsko gospodinjstvo, podizvajalske storitve in čiščenje poslovnih prostorov po Sloveniji."
         canonical="https://www.williamscleaning.si/"
         schemaJson={homeSchema}
       />
@@ -140,7 +140,7 @@ export default function Home() {
               </p>
 
               <p className="about-desc-secondary">
-                Zavedamo se, da vsak objekt zahteva individualen pristop. Pred pričetkom sodelovanja natančno analiziramo vaše operativne potrebe, pripravimo prilagojen načrt vzdrževanja ter določimo natančne evropske higienske standarde kakovosti. Naše ekipe za hotelsko gospodinjstvo in profesionalno čiščenje podjetij zagotavljajo 24/7 operativno podporo v Ljubljani, na Bledu, v <Link to="/ciscenje-hotelov-portoroz" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Portorožu</Link>, <Link to="/ciscenje-poslovnih-prostorov-maribor" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Mariboru</Link> in drugod po Sloveniji.
+                Zavedamo se, da vsak objekt zahteva individualen pristop. Pred pričetkom sodelovanja natančno analiziramo vaše operativne potrebe, pripravimo prilagojen načrt vzdrževanja ter določimo natančne evropske higienske standarde kakovosti. Hotelskim hišam zagotavljamo usposobljene ekipe za vsakodnevno hotelsko gospodinjstvo in pripravo sob med menjavami gostov, podjetjem pa redno čiščenje poslovnih prostorov ter pisarn zunaj delovnega časa v Ljubljani, na Bledu, v <Link to="/ciscenje-hotelov-portoroz" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Portorožu</Link>, <Link to="/ciscenje-poslovnih-prostorov-maribor" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Mariboru</Link> in drugod po Sloveniji.
               </p>
 
               {/* 4 Feature Bullet points with checkmarks */}
@@ -282,7 +282,7 @@ export default function Home() {
                   Sodelujte z nami
                 </h3>
                 <p className="mission-card-desc">
-                  Iščete zanesljivega partnerja za dolgoročno <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">pogodbeno čiščenje</Link>, <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">podizvajalske storitve čiščenja</Link> ali sezonsko hotelsko čiščenje? Naša prilagodljiva kadrovska struktura ponuja takojšnjo rešitev za vaše objekte po vsej Sloveniji.
+                  Iščete zanesljivega partnerja za dolgoročno <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">pogodbeno čiščenje</Link>, <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">podizvajalske storitve čiščenja</Link> ali sezonsko hotelsko čiščenje? Kot B2B partner zagotavljamo pregledne pogodbene dogovore, stalni terenski nadzor kakovosti in hitro kadrovsko podporo za vaše objekte po vsej Sloveniji.
                 </p>
               </div>
               <div className="mission-card-footer">
