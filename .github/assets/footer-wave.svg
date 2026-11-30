@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Claviro Cleaning Footer Wave">
+  <defs>
+    <linearGradient id="fWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#073842"/>
+      <stop offset="50%" stop-color="#0A5463"/>
+      <stop offset="100%" stop-color="#168B9F"/>
+    </linearGradient>
+    <linearGradient id="fWaveTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#32B3BF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#C5A46D" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#40C7CE" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fWaveTop)" d="M0,45 C260,10 540,78 860,38 C1020,18 1120,48 1200,32 L1200,100 L0,100 Z">
+    <animate attributeName="d"
+      values="M0,45 C260,10 540,78 860,38 C1020,18 1120,48 1200,32 L1200,100 L0,100 Z;
+              M0,32 C280,75 560,12 880,48 C1040,66 1130,20 1200,42 L1200,100 L0,100 Z;
+              M0,45 C260,10 540,78 860,38 C1020,18 1120,48 1200,32 L1200,100 L0,100 Z"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path fill="url(#fWaveGrad)" d="M0,58 C240,84 480,26 760,56 C960,78 1090,38 1200,54 L1200,100 L0,100 Z">
+    <animate attributeName="d"
+      values="M0,58 C240,84 480,26 760,56 C960,78 1090,38 1200,54 L1200,100 L0,100 Z;
+              M0,48 C260,26 520,82 780,46 C980,20 1100,70 1200,48 L1200,100 L0,100 Z;
+              M0,58 C240,84 480,26 760,56 C960,78 1090,38 1200,54 L1200,100 L0,100 Z"
+      dur="10s" repeatCount="indefinite"/>
+  </path>
+</svg>

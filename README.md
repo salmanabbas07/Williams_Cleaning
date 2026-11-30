@@ -1,297 +1,235 @@
 <div align="center">
 
-# ✨ William Cleaning Services
+<img src=".github/assets/hero-banner.svg" alt="Claviro Cleaning — B2B Hotel Housekeeping, Commercial Cleaning & Subcontracting Platform in Slovenia" width="100%" />
 
-### Modern Full-Stack Web Platform & Inquiries System
+<br />
 
+[![React](https://img.shields.io/badge/Frontend-React%2018.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Bundler-Vite%205.4-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![TailwindCSS](https://img.shields.io/badge/Styling-Tailwind%20CSS%203-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![PHP](https://img.shields.io/badge/Backend-Core%20PHP%208.x-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![PHPMailer](https://img.shields.io/badge/Mailer-PHPMailer%20v6.9-green?style=for-the-badge&logo=gmail&logoColor=white)](https://github.com/PHPMailer/PHPMailer)
-[![React](https://img.shields.io/badge/Frontend-React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Build%20Tool-Vite%205-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![TailwindCSS](https://img.shields.io/badge/Styling-Tailwind%20CSS%203-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Hostinger Ready](https://img.shields.io/badge/Deployment-Hostinger%20Ready-673AB7?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/)
+[![PHPMailer](https://img.shields.io/badge/Mailer-PHPMailer%206.9-10B981?style=for-the-badge&logo=gmail&logoColor=white)](https://github.com/PHPMailer/PHPMailer)
+[![reCAPTCHA](https://img.shields.io/badge/Security-reCAPTCHA%20v2-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.google.com/recaptcha)
+[![SEO](https://img.shields.io/badge/Technical%20SEO-14%20Canonical%20Routes-0A5463?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.williamscleaning.si/sitemap.xml)
+[![Deployment](https://img.shields.io/badge/Deploy-Hostinger%20%7C%20Vercel-123B50?style=for-the-badge&logo=vercel&logoColor=white)](https://www.williamscleaning.si)
 
 <p align="center">
-  <b>Vrhunske storitve hotelskega in poslovnega čiščenja po vsej Sloveniji</b><br>
-  Premium hotel housekeeping & commercial cleaning services web platform.
+  <b>Vrhunske B2B storitve čiščenja hotelov, zagotavljanja sobaric, podizvajanja in poslovnega čiščenja po vsej Sloveniji</b><br/>
+  Production-ready full-stack web platform for <b>Claviro Cleaning</b> (<code>williamscleaning.si</code>)
 </p>
 
-[Quick Start](#-quick-start-guide) • [Architecture](#-project-architecture) • [SMTP Setup](#-gmail-smtp-app-password) • [Hostinger Deployment](#-hostinger-deployment-guide) • [API Docs](#-api-endpoints) • [Troubleshooting](#-troubleshooting--faq)
-
----
+[Overview](#-overview) •
+[Architecture](#-system-architecture) •
+[B2B SEO & Routes](#-b2b-seo-architecture--slovenian-routes) •
+[Project Structure](#-project-structure) •
+[Quick Start](#-quick-start-guide) •
+[Deployment](#-deployment-guide) •
+[API Reference](#-api-endpoints) •
+[Security](#-security--environment)
 
 </div>
 
+---
+
 ## 📌 Overview
 
-**William Cleaning Services** is a production-ready, full-stack web application tailored for hotel housekeeping and commercial cleaning services in Slovenia.
+**Claviro Cleaning** (`williamscleaning.si`) is a full-stack Slovenian B2B web platform engineered for **hotel housekeeping**, **seasonal housekeeping staffing**, **B2B cleaning subcontracting**, **commercial & office cleaning**, and **tourist apartment management** across Slovenia.
 
-- **Frontend**: High-performance Single Page Application (SPA) built with **React 18**, **Vite**, and **Tailwind CSS**. Optimized for instant page loads, smooth navigation, and fully responsive layouts.
-- **Backend**: Lightweight, secure **Core PHP 8.x** REST API with **PHPMailer**. Engineered with **zero Node.js dependencies on the server**, making it 100% plug-and-play for shared hosting environments like **Hostinger**.
+> [!TIP]
+> **Zero-Server-Dependency Backend:** The inquiry API runs natively on **Core PHP 8.x** with pre-bundled **PHPMailer** — no Node.js runtime or Composer CLI required on shared hosting (Hostinger Apache), while the frontend builds into an ultra-fast **React 18 + Vite 5** bundle ready for Apache or Vercel.
 
----
+### ✨ Key Capabilities
 
-## 🌟 Key Highlights
-
-| Feature | Description |
+| Pillar | Highlights |
 | :--- | :--- |
-| ⚡ **Blazing Fast SPA** | Client-side routing with Apache `.htaccess` rewrites (zero 404 errors on direct refresh). |
-| 🛡️ **Zero Node Server** | Backend runs natively on PHP 8.x without needing Node.js, PM2, or server SSH. |
-| ✉️ **Reliable Mail Delivery** | Inquiry submissions are dispatched instantly via Gmail SMTP with dual HTML & Plain-text templates. |
-| 🔒 **Built-in Security** | Rate limiting (IP-based spam protection), strict CORS origins, header injection sanitization, and payload size guards. |
-| 🌐 **Production Ready** | Pre-bundled PSR-4 autoloader for PHPMailer; no manual `composer install` command required. |
+| 🎨 **Brand & UI** | Tailored Slovenian B2B experience in `#F5EEDC` / `#0A5463` / `#168B9F` / `#C5A46D`, smooth hero & partner review carousels, WCAG-conscious contrasts, and responsive mobile drawer navigation. |
+| 🔍 **B2B Technical SEO** | 14 canonical indexable URLs (6 core + 8 regional/service B2B landing pages), `@graph` JSON-LD (`Organization`, `LocalBusiness`/`CleaningService`, `Service`, `FAQPage`, `BreadcrumbList`), dynamic Open Graph & Twitter Cards, zero-flash crawler HTML (`#seo-static-content`), and strict 404 `noindex, follow`. |
+| 🛡️ **Protected Inquiry Flow** | Client + server validation, **Google reCAPTCHA v2** human verification, file-locked IP rate limiting (`5 requests / 15 min`), XSS & header-injection sanitization, and `10KB` payload caps. |
+| ⚡ **Production Performance** | Route-level `React.lazy` code splitting, manual vendor/icon chunking, responsive `-mobile.webp` / `-desktop.webp` hero LCP preloading, non-blocking Google Fonts, and 1-year immutable `.htaccess` caching. |
 
 ---
 
-## 📁 Project Architecture
+## 🧠 System Architecture
+
+```mermaid
+flowchart LR
+    A[B2B Visitor / Search Crawler] -->|HTTPS + SPA Rewrite| B[React 18 + Vite 5 SPA]
+    B -->|Dynamic Head Tags + JSON-LD| C[SEO Engine: 14 Canonical Routes]
+    B -->|Form Submit + reCAPTCHA Token| D[Core PHP 8.x REST API]
+    D --> E[RateLimiter: IP File Locks]
+    D --> F[Validator + XSS Sanitizer]
+    D --> G[Google reCAPTCHA v2 Verify]
+    D --> H[PHPMailer 6.9 over Gmail SSL/TLS]
+    H -->|HTML + Plain-Text Email| I[Business Inbox]
+```
+
+---
+
+## 🎯 B2B SEO Architecture & Slovenian Routes
+
+All public URLs follow a strict canonical structure (`https://www.williamscleaning.si/...`) verified across [sitemap.xml](frontend/public/sitemap.xml) and [robots.txt](frontend/public/robots.txt), serving confirmed Slovenian locations (**Ljubljana, Bled, Kranjska Gora, Bohinj, Koper, Portorož, Piran, Maribor, Celje, Kranj**).
+
+### Core Website Routes
+- `/` — Homepage (`Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov`)
+- `/o-nas` — Company Overview & 5-Step Staff Vetting System (`AboutPage` + `BreadcrumbList`)
+- `/storitve` — Interactive B2B Services Hub (`Service` + `BreadcrumbList`)
+- `/pogosta-vprasanja` — B2B Frequently Asked Questions (`FAQPage` + `BreadcrumbList`)
+- `/blog` — Industry Insights & Articles Hub (`CollectionPage` + `BreadcrumbList`)
+- `/kontakt` — Ljubljana HQ Contact Cards, WhatsApp & Validated Inquiry Form (`ContactPage`)
+
+### Dedicated B2B Service & Regional Landing Pages
+| Route | Target B2B Keyword | Primary Focus |
+| :--- | :--- | :--- |
+| `/ciscenje-hotelov-ljubljana` | `čiščenje hotelov Ljubljana` | City, congress & business hotel housekeeping in Ljubljana |
+| `/sobarice-za-hotele` | `sobarice za hotele` | Room attendants, floor supervisors & 5-step vetted hotel staff |
+| `/podizvajalec-za-ciscenje` | `podizvajalec za čiščenje` | B2B subcontracting & outsourcing partnerships across Slovenia |
+| `/ciscenje-poslovnih-prostorov` | `čiščenje poslovnih prostorov` | Contractual commercial & after-hours office cleaning |
+| `/ciscenje-hotelov-bled` | `čiščenje hotelov Bled` | Resort & seasonal hotel housekeeping in Bled, Bohinj & Kranjska Gora |
+| `/ciscenje-apartmajev-bled` | `čiščenje apartmajev Bled` | Guest-turnover apartment cleaning for accommodation operators |
+| `/ciscenje-hotelov-portoroz` | `čiščenje hotelov Portorož` | Coastal hotels & seasonal resorts in Portorož, Piran & Koper |
+| `/ciscenje-poslovnih-prostorov-maribor` | `čiščenje poslovnih prostorov Maribor` | Contractual commercial & office cleaning in Maribor & Celje |
+
+<details>
+<summary><b>📄 Related SEO Documentation & Content Drafts in This Repository</b></summary>
+
+- [SEO_IMPLEMENTATION_PRD.md](SEO_IMPLEMENTATION_PRD.md) — Complete 13-section SEO implementation specification & PDF audit checklist.
+- [SEO_IMPLEMENTATION_REPORT_EN_SI.md](SEO_IMPLEMENTATION_REPORT_EN_SI.md) — Bilingual English & Slovenian technical implementation report.
+- [frontend/update_today.pdf](frontend/update_today.pdf) — Printable A4 executive summary for management (EN & SL).
+- [content-drafts/BLOG_CONTENT_DRAFTS_SI.md](content-drafts/BLOG_CONTENT_DRAFTS_SI.md) — 4 full Week 1–4 Slovenian B2B blog articles + 20 editorial outlines *(drafts awaiting approval)*.
+- [content-drafts/SOCIAL_MEDIA_DRAFTS_SI.md](content-drafts/SOCIAL_MEDIA_DRAFTS_SI.md) — 12 Slovenian LinkedIn/Facebook/Instagram drafts, 4-week schedule & hashtags *(drafts awaiting approval)*.
+
+</details>
+
+---
+
+## 📁 Project Structure
 
 ```text
 cleanup/
+├── .github/assets/                   # Animated SVG header & footer assets for README
+├── content-drafts/                   # Approved-pending Slovenian blog & social drafts (.md)
+├── SEO_IMPLEMENTATION_PRD.md         # Master SEO implementation PRD
+├── SEO_IMPLEMENTATION_REPORT_EN_SI.md# Bilingual English & Slovenian SEO audit report
+├── vercel.json                       # Vercel SPA rewrite configuration
+├── package.json                      # Root build script (`npm run build`)
 │
-├── 📂 frontend/                      # React + Vite Client Application
-│   ├── 📂 public/                    # Static public assets, favicon & .htaccess for SPA
-│   │   ├── .htaccess                 # Apache SPA rewrite rules (fixes 404 on refresh)
-│   │   └── favicon.ico
-│   ├── 📂 src/
-│   │   ├── 📂 assets/                # Logos, banner images, SVG icons
-│   │   ├── 📂 components/            # Reusable UI components (Navbar, Footer, ContactForm, etc.)
-│   │   ├── 📂 pages/                 # Route views (Home, About, Services, FAQ, Blog, Contact)
-│   │   ├── App.jsx                   # Main React routing wrapper
-│   │   ├── index.css                 # Tailwind directives & global styling
-│   │   └── main.jsx                  # React DOM mount point
-│   ├── .env                          # Frontend environment config (VITE_BACKEND_URL)
-│   ├── .env.example                  # Template for frontend environment variables
-│   ├── index.html                    # HTML entry point with Schema.org SEO metadata
-│   ├── package.json                  # Frontend scripts & NPM dependencies
-│   ├── tailwind.config.js            # Custom theme colors & spacing config
-│   └── vite.config.js                # Vite build pipeline configuration
+├── frontend/                         # React 18 + Vite 5 + Tailwind CSS 3 Application
+│   ├── public/
+│   │   ├── .htaccess                 # Apache canonical www redirect, SPA fallback & caching
+│   │   ├── images/                   # Optimized WebP brand & responsive hero images
+│   │   ├── og-image.jpg              # Branded Open Graph social preview (2848×1504)
+│   │   ├── logo.png / favicon.*      # Brand icons & Apple touch icon
+│   │   ├── robots.txt                # Search crawler directives
+│   │   └── sitemap.xml               # Canonical XML sitemap (14 public routes)
+│   ├── src/
+│   │   ├── components/               # Navbar, Footer, HeroCarousel, SEO, ContactForm, etc.
+│   │   ├── data/                     # services.js, b2bLandingPages.js, blogPosts.js, etc.
+│   │   ├── pages/                    # Home, About, Services, B2BService, FAQ, Blog, Contact
+│   │   ├── App.jsx                   # Lazy-loaded React Router v6 routes + 404 noindex
+│   │   ├── index.css                 # Centralized CSS tokens (--website-bg) & Tailwind
+│   │   └── main.jsx                  # React DOM entry point
+│   ├── index.html                    # Head metadata, @graph JSON-LD & crawler fallback
+│   ├── vite.config.js                # Vite build & manual chunking configuration
+│   └── update_today.pdf              # Printable bilingual executive SEO report
 │
-├── 📂 backend/                       # Core PHP REST API Service
-│   ├── 📂 config/
-│   │   ├── config.php                # .env loader, CORS negotiation & runtime error settings
-│   │   └── mail.php                  # SMTP credentials & PHPMailer settings
-│   ├── 📂 controllers/
-│   │   └── InquiryController.php     # Inquiry processing, validation flow & response handling
-│   ├── 📂 helpers/
-│   │   ├── RateLimiter.php           # File-based IP rate limiter (anti-spam protection)
-│   │   ├── Response.php              # Standardized JSON response emitter (status & headers)
-│   │   └── Validator.php             # Strict server-side input validator & HTML sanitizer
-│   ├── 📂 routes/
-│   │   └── api.php                   # Request router dispatching endpoints to controllers
-│   ├── 📂 services/
-│   │   └── EmailService.php          # Inquiry email builder (HTML + Plain text) & SMTP sender
-│   ├── 📂 storage/
-│   │   └── 📂 cache/                 # Writable directory for temporary rate-limit storage
-│   ├── 📂 vendor/
-│   │   ├── 📂 phpmailer/             # Official PHPMailer v6.9 library (standalone)
-│   │   └── autoload.php              # Custom PSR-4 autoloader (No Composer CLI needed)
-│   ├── .env                          # Production credentials & SMTP secrets (kept private)
-│   ├── .env.example                  # Template for backend environment variables
-│   ├── .htaccess                     # Front-controller rewrite to index.php & .env protection
-│   └── index.php                     # API entry point & security headers
-│
-└── 📄 README.md                      # Comprehensive project guide & documentation
+└── backend/                          # Core PHP 8.x REST API Service (No Composer needed)
+    ├── config/                       # .env loader, CORS, rate-limit & SMTP config
+    ├── controllers/                  # InquiryController.php (reCAPTCHA + email dispatch)
+    ├── helpers/                      # RateLimiter.php, Response.php, Validator.php
+    ├── routes/api.php                # API router (GET /, GET /api/health, POST /api/inquiry/send)
+    ├── services/EmailService.php     # HTML + Plain-Text inquiry email builder
+    ├── storage/cache/                # IP-based rate-limit cache files
+    └── vendor/                       # Bundled PHPMailer v6.9 + PSR-4 autoloader
 ```
 
 ---
 
 ## 🚀 Quick Start Guide
 
-Run both the frontend and backend locally in under 3 minutes.
+### Prerequisites
+- **Node.js** `v18+` (tested on `v22.x`)
+- **PHP** `v8.0+` (XAMPP, Laragon, or standalone PHP CLI)
 
-### 📋 Prerequisites
-Make sure you have installed:
-- **Node.js** (v18 or higher) — [Download Node.js](https://nodejs.org/)
-- **PHP** (v8.0 or higher) — Included in [XAMPP](https://www.apachefriends.org/), [Laragon](https://laragon.org/), or via standalone PHP.
-
----
-
-### Step 1: Start Backend (PHP)
-
-1. Open your terminal and navigate to the `backend/` directory:
-   ```bash
-   cd backend
-   ```
-
-2. Setup your environment variables:
-   Copy `.env.example` to `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-
-3. Update `backend/.env` with your SMTP details:
-   ```ini
-   APP_ENV=development
-   FRONTEND_URL=http://localhost:5173
-
-   # Gmail SMTP Settings
-   SMTP_HOST=smtp.gmail.com
-   SMTP_PORT=465
-   SMTP_USER=info.willamscleaning@gmail.com
-   SMTP_PASS=your_16_digit_app_password
-   SMTP_FROM_NAME="William Cleaning Services"
-   RECEIVER_EMAIL=info.willamscleaning@gmail.com
-   ```
-
-4. Start the PHP built-in server:
-   ```bash
-   php -S localhost:5000 index.php
-   ```
-   > 🟢 **Backend Live at:** `http://localhost:5000`  
-   > Verify by visiting `http://localhost:5000/api/health` in your browser.
-
----
-
-### Step 2: Start Frontend (React)
-
-1. Open a **second terminal window** and navigate to `frontend/`:
-   ```bash
-   cd frontend
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Create your `frontend/.env` file:
-   ```ini
-   VITE_BACKEND_URL=http://localhost:5000
-   ```
-
-4. Launch the Vite development server:
-   ```bash
-   npm run dev
-   ```
-   > 🔵 **Frontend Live at:** `http://localhost:5173`
-
----
-
-## 📧 Gmail SMTP & App Password
-
-Standard Gmail account passwords cannot be used for third-party automated sending. You must generate a **Google App Password**.
-
-> [!TIP]
-> Setting this up takes less than 60 seconds.
-
-1. Open **Google Account Security**: [https://myaccount.google.com/security](https://myaccount.google.com/security)
-2. Confirm that **2-Step Verification** is turned **ON**.
-3. In the search bar at the top, type **"App passwords"** and select it.
-4. Set an app name (e.g. `William Cleaning Website`) and click **Create**.
-5. Google will provide a **16-character password** (e.g. `abcd efgh ijkl mnop`).
-6. Copy this password, remove any spaces, and set it as `SMTP_PASS` in `backend/.env`:
-   ```ini
-   SMTP_PASS=abcdefghijklmnop
-   ```
-
----
-
-## 🌐 Hostinger Deployment Guide
-
-This project is tailored for Hostinger's Apache environment. You can deploy it using either a **subdomain** or a **subfolder**.
-
+### 1. Start the PHP Backend API
+```bash
+cd backend
+cp .env.example .env
+# Update backend/.env with your Gmail SMTP App Password and RECAPTCHA_SECRET_KEY
+php -S localhost:5000 index.php
 ```
-                HOSTINGER DEPLOYMENT OPTIONS
-                
-   Option A: Subdomain                  Option B: Subfolder
-   ┌──────────────────────────┐         ┌──────────────────────────┐
-   │ Frontend:                │         │ Frontend:                │
-   │ williamscleaning.si      │         │ williamscleaning.si      │
-   │                          │         │                          │
-   │ Backend API:             │         │ Backend API:             │
-   │ api.williamscleaning.si  │         │ williamscleaning.si/api  │
-   └──────────────────────────┘         └──────────────────────────┘
+Verify backend health at `http://localhost:5000/api/health`.
+
+### 2. Start the React + Vite Frontend
+```bash
+cd frontend
+npm install
+cp .env.example .env
+# Set VITE_BACKEND_URL=http://localhost:5000 and VITE_RECAPTCHA_SITE_KEY
+npm run dev
 ```
+Open `http://localhost:5173` in your browser.
 
-### 1. Backend Upload
-
-1. Login to **Hostinger hPanel** and open **File Manager**.
-2. Choose your deployment path:
-   - **Subfolder (Recommended)**: Inside `public_html/`, create a folder named `backend/` and upload all files from `backend/` into `public_html/backend/`.
-   - **Subdomain**: Create a subdomain (e.g., `api.williamscleaning.si`) in Hostinger and upload the contents of `backend/` into its `public_html/`.
-3. In Hostinger File Manager, create or edit `.env` in the backend root:
-   ```ini
-   APP_ENV=production
-   FRONTEND_URL=https://williamscleaning.si,https://www.williamscleaning.si
-
-   SMTP_HOST=smtp.gmail.com
-   SMTP_PORT=465
-   SMTP_USER=info.willamscleaning@gmail.com
-   SMTP_PASS=your_16_digit_app_password
-   SMTP_FROM_NAME="William Cleaning Services"
-   RECEIVER_EMAIL=info.willamscleaning@gmail.com
-   ```
-4. Verify directory permissions:
-   - `backend/storage/cache/` must have permission **`0755`** or **`0775`** (writable for rate-limiting files).
+### 3. Production Build
+From the project root:
+```bash
+npm run build
+```
+Generates the optimized bundle inside `frontend/dist/`.
 
 ---
 
-### 2. Frontend Build & Upload
+## 📧 Gmail SMTP & reCAPTCHA Setup
 
-1. In your local `frontend/.env`, set the production backend URL:
-   ```ini
-   VITE_BACKEND_URL=https://williamscleaning.si/backend
-   # Or if using subdomain:
-   # VITE_BACKEND_URL=https://api.williamscleaning.si
-   ```
+<details>
+<summary><b>Click to expand Gmail App Password & Google reCAPTCHA v2 setup steps</b></summary>
 
-2. Build the optimized production bundle:
-   ```bash
-   cd frontend
-   npm run build
-   ```
-   This generates the production files inside `frontend/dist/`.
+1. **Gmail App Password (`SMTP_PASS`):**
+   - Enable **2-Step Verification** on your Google Account (`myaccount.google.com/security`).
+   - Open **App passwords**, generate a password for `Claviro Cleaning Website`, remove spaces, and set it as `SMTP_PASS` in `backend/.env`.
+2. **Google reCAPTCHA v2:**
+   - Register your domain (`williamscleaning.si`, `www.williamscleaning.si`, `localhost`) in the Google reCAPTCHA Admin Console using **reCAPTCHA v2 ("I'm not a robot" Checkbox)**.
+   - Set the **Site Key** as `VITE_RECAPTCHA_SITE_KEY` in `frontend/.env`.
+   - Set the **Secret Key** as `RECAPTCHA_SECRET_KEY` in `backend/.env`.
 
-3. Upload **everything inside `frontend/dist/`** into your domain's `public_html/`.
+</details>
 
-> [!IMPORTANT]
-> Ensure the `.htaccess` file from `frontend/dist/.htaccess` is uploaded to `public_html/`. It enables React Router to handle direct page refreshes (such as `/kontakt` or `/storitve`) without throwing a 404 error.
+---
+
+## 🌐 Deployment Guide
+
+### Option A: Hostinger (Apache / LiteSpeed Shared Hosting)
+1. Upload `backend/` to `public_html/backend/` (or an `api.` subdomain), configure `backend/.env` with `APP_ENV=production` and `FRONTEND_URL=https://williamscleaning.si,https://www.williamscleaning.si`, and ensure `backend/storage/cache/` is writable (`0755` / `0775`).
+2. Set `VITE_BACKEND_URL=https://www.williamscleaning.si/backend` (or subdomain URL) and `VITE_RECAPTCHA_SITE_KEY` in `frontend/.env`, then run `npm run build`.
+3. Upload the contents of `frontend/dist/` directly into `public_html/` (including `.htaccess` for 301 `www` canonicalization, SPA routing, and 1-year static asset caching).
+
+### Option B: Vercel (Frontend) + External PHP Host (Backend)
+- `vercel.json` is pre-configured with `buildCommand`, `outputDirectory: "frontend/dist"`, and SPA `rewrites`.
+- Add `VITE_BACKEND_URL` and `VITE_RECAPTCHA_SITE_KEY` in Vercel Project Environment Variables.
 
 ---
 
 ## 🧪 API Endpoints
 
-All responses are returned with the `Content-Type: application/json` header.
+All endpoints return `Content-Type: application/json`.
 
-### 1. Server Welcome
-- **Route**: `GET /`
-- **Purpose**: Verify base backend status and view endpoint links.
-```json
-{
-  "success": true,
-  "message": "William Cleaning Services Backend is running.",
-  "healthCheck": "/api/health",
-  "inquiryEndpoint": "POST /api/inquiry/send"
-}
-```
+| Method | Route | Purpose |
+| :--- | :--- | :--- |
+| `GET` | `/` | Service welcome status & endpoint discovery |
+| `GET` | `/api/health` | Uptime & health status (`status: "UP"`) |
+| `POST` | `/api/inquiry/send` *(alias `/api/inquiry`)* | Validates contact fields + reCAPTCHA token, enforces IP rate limits, sends SMTP inquiry email |
 
----
+<details>
+<summary><b>📦 Sample Request & Response Payloads (<code>POST /api/inquiry/send</code>)</b></summary>
 
-### 2. Health Check
-- **Route**: `GET /api/health`
-- **Purpose**: Uptime monitoring and server availability check.
-```json
-{
-  "success": true,
-  "service": "William Cleaning Services Backend API",
-  "status": "UP",
-  "timestamp": "2026-11-10T17:00:00Z"
-}
-```
-
----
-
-### 3. Submit Customer Inquiry
-- **Route**: `POST /api/inquiry/send` *(Alias: `POST /api/inquiry`)*
-- **Headers**: `Content-Type: application/json`
-- **Request Body**:
+#### Request Body
 ```json
 {
   "name": "Janez Novak",
-  "email": "janez.novak@podjetje.si",
+  "email": "janez.novak@hotel.si",
   "phone": "+386 69 803 622",
   "subject": "hotel-housekeeping",
-  "message": "Pozdravljeni, zanimamo se za celovito čiščenje hotelskih sob v glavni turistični sezoni."
+  "message": "Pozdravljeni, zanimamo se za celovito čiščenje hotelskih sob v glavni sezoni.",
+  "captchaToken": "<google_recaptcha_v2_token>"
 }
 ```
 
@@ -303,20 +241,6 @@ All responses are returned with the `Content-Type: application/json` header.
 }
 ```
 
-#### Validation Error (`400 Bad Request`)
-```json
-{
-  "success": false,
-  "message": "Vnesite veljaven e-poštni naslov (Invalid email address).",
-  "errors": [
-    {
-      "field": "email",
-      "message": "Vnesite veljaven e-poštni naslov (Invalid email address)."
-    }
-  ]
-}
-```
-
 #### Rate Limit Exceeded (`429 Too Many Requests`)
 ```json
 {
@@ -325,95 +249,66 @@ All responses are returned with the `Content-Type: application/json` header.
 }
 ```
 
----
-
-## 🔐 Security & Optimization
-
-- **🛡️ Cross-Origin Resource Sharing (CORS)**: Preflight `OPTIONS` requests are handled automatically. Only origins specified in `FRONTEND_URL` are granted access.
-- **⏱️ Anti-Spam Rate Limiter**: 
-  - Submissions are capped at **5 requests per 15 minutes** per IP address.
-  - Rate limits are stored safely in `backend/storage/cache/` using file-based locks.
-- **🧼 Data Sanitization**: Incoming strings are sanitized against XSS, script injection, and email header injection (`\r`, `\n`).
-- **📦 Payload Size Guard**: Payloads exceeding **10KB** are rejected immediately to protect server RAM.
-- **🚫 File Protection**: The `.htaccess` file prevents public web access to `.env`, `.git`, and config files.
+</details>
 
 ---
 
-## ⚙️ Environment Configuration Reference
+## 🔐 Security & Environment
 
-### Backend (`backend/.env`)
+### Security Protections Built In
+- **CORS Allowlist:** Only origins defined in `FRONTEND_URL` are permitted; preflight `OPTIONS` handled cleanly.
+- **Dual Rate Limiting:** Global API cap (`100 req / 15 min`) and strict inquiry cap (`5 req / 15 min` per IP) stored via file locks in `backend/storage/cache/`.
+- **reCAPTCHA v2 Verification:** Server-side verification against Google `siteverify` API.
+- **Sanitization & Guards:** XSS/HTML escaping, email header injection (`\r`, `\n`) blocking, `10KB` payload guard, and `.htaccess` protection blocking public access to `.env` & `.git`.
 
-| Variable | Description | Example / Default | Required |
-| :--- | :--- | :--- | :---: |
-| `APP_ENV` | Application environment (`development` or `production`) | `production` | Yes |
-| `FRONTEND_URL` | Allowed frontend origins (comma-separated for multiple) | `https://williamscleaning.si` | Yes |
-| `SMTP_HOST` | SMTP server hostname | `smtp.gmail.com` | Yes |
-| `SMTP_PORT` | SMTP port (`465` for SSL, `587` for TLS) | `465` | Yes |
-| `SMTP_USER` | SMTP username / Google account | `info.willamscleaning@gmail.com` | Yes |
-| `SMTP_PASS` | 16-character Google App Password | `abcd efgh ijkl mnop` | Yes |
-| `SMTP_FROM_NAME`| Name displayed as sender in recipient inbox | `William Cleaning Services` | No |
-| `RECEIVER_EMAIL`| Recipient inbox that receives customer inquiries | `info.willamscleaning@gmail.com` | Yes |
-
-### Frontend (`frontend/.env`)
-
-| Variable | Description | Example |
+### Environment Reference
+| Scope | Variable | Example / Default |
 | :--- | :--- | :--- |
-| `VITE_BACKEND_URL` | Base URL of the PHP backend API | `https://williamscleaning.si/backend` |
+| **Backend** (`backend/.env`) | `APP_ENV` | `production` |
+| **Backend** (`backend/.env`) | `FRONTEND_URL` | `https://williamscleaning.si,https://www.williamscleaning.si` |
+| **Backend** (`backend/.env`) | `SMTP_HOST` / `SMTP_PORT` | `smtp.gmail.com` / `465` |
+| **Backend** (`backend/.env`) | `SMTP_USER` / `SMTP_PASS` | Gmail address / 16-char Google App Password |
+| **Backend** (`backend/.env`) | `RECEIVER_EMAIL` | `info.willamscleaning@gmail.com` |
+| **Backend** (`backend/.env`) | `RECAPTCHA_SECRET_KEY` | Google reCAPTCHA v2 server secret key |
+| **Frontend** (`frontend/.env`) | `VITE_BACKEND_URL` | `https://www.williamscleaning.si/backend` |
+| **Frontend** (`frontend/.env`) | `VITE_RECAPTCHA_SITE_KEY` | Google reCAPTCHA v2 client site key |
 
 ---
 
-## ❓ Troubleshooting & FAQ
+## ❓ Troubleshooting
 
 <details>
-<summary><b>1. Why does direct page refresh give a 404 error on Hostinger?</b></summary>
-<p>
+<summary><b>1. Direct page refresh returns 404 on Apache / Hostinger</b></summary>
 
-This happens when the web server doesn't know how to route single-page client applications.
-**Solution**: Make sure the `.htaccess` file inside `frontend/public/.htaccess` is uploaded to your Hostinger `public_html/` folder. It redirects all non-file requests to `index.html`.
-</p>
+Ensure `frontend/public/.htaccess` was copied into `frontend/dist/.htaccess` and uploaded to `public_html/`. It rewrites non-file SPA routes cleanly to `/index.html`.
 </details>
 
 <details>
-<summary><b>2. How to fix "CORS error: No 'Access-Control-Allow-Origin' header present"?</b></summary>
-<p>
+<summary><b>2. CORS error when submitting the contact form</b></summary>
 
-Verify that `FRONTEND_URL` in `backend/.env` exactly matches your frontend domain (including protocol `https://` and `www` if used).
+Confirm `FRONTEND_URL` in `backend/.env` matches the exact browser origin (protocol + `www` / non-`www`), e.g.:
 ```ini
 FRONTEND_URL=https://williamscleaning.si,https://www.williamscleaning.si
 ```
-</p>
 </details>
 
 <details>
-<summary><b>3. Why am I getting "SMTP Error: Could not authenticate"?</b></summary>
-<p>
+<summary><b>3. "SMTP Error: Could not authenticate"</b></summary>
 
-Google does not accept regular account passwords for SMTP.
-1. Make sure **2-Step Verification** is turned on in your Google Account.
-2. Generate an **App Password** from [Google Security](https://myaccount.google.com/security).
-3. Paste the 16-character key (without spaces) into `backend/.env` as `SMTP_PASS`.
-</p>
-</details>
-
-<details>
-<summary><b>4. Does this backend need Composer or Node.js on the server?</b></summary>
-<p>
-
-**No.** The backend is pure Core PHP 8.x. PHPMailer and a custom PSR-4 autoloader are already included inside `backend/vendor/`, so it runs out-of-the-box on any standard Hostinger shared hosting plan.
-</p>
+Gmail blocks standard passwords for SMTP. Turn on **2-Step Verification**, create a **Google App Password**, remove spaces, and set it as `SMTP_PASS` in `backend/.env`.
 </details>
 
 ---
 
-## 📞 Support & Inquiries
+## 📞 Support & Official Contacts
 
-For questions or support regarding this codebase:
-- 📧 **Email**: [info.willamscleaning@gmail.com](mailto:info.willamscleaning@gmail.com)
-- 🌐 **Website**: [williamscleaning.si](https://williamscleaning.si)
-- 📍 **Location**: Ljubljana, Slovenia
+- 🏢 **Brand:** Claviro Cleaning (`www.williamscleaning.si`)
+- 📍 **Address:** Kotnikova ulica 28, 1000 Ljubljana, Slovenija
+- 📞 **Phone:** `+386 69 803 622` | `040 791 618`
+- 📧 **Email:** [info.willamscleaning@gmail.com](mailto:info.willamscleaning@gmail.com)
 
----
+<img src=".github/assets/footer-wave.svg" alt="Claviro Cleaning Footer Wave" width="100%" />
 
 <div align="center">
-  <sub>Built with ❤️ for <b>William Cleaning Services</b>. All rights reserved.</sub>
+  <sub>Built with precision for <b>Claviro Cleaning</b> &bull; Slovenia B2B Cleaning &amp; Hospitality Platform</sub>
 </div>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Claviro Cleaning — B2B Hotel Housekeeping, Commercial Cleaning and Subcontracting Platform in Slovenia">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062B33">
+        <animate attributeName="stop-color" values="#062B33;#083D48;#062B33" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="52%" stop-color="#0A5463">
+        <animate attributeName="stop-color" values="#0A5463;#0D697B;#0A5463" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#147D90">
+        <animate attributeName="stop-color" values="#147D90;#168B9F;#147D90" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="ccGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#40C7CE"/>
+      <stop offset="100%" stop-color="#168B9F"/>
+    </linearGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C5A46D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#40C7CE" stop-opacity="0"/>
+      <animate attributeName="x1" values="-60%;100%;-60%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="20%;180%;20%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#32B3BF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#40C7CE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#168B9F" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5EEDC" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#C5A46D" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#40C7CE" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Ambient Glow Circles -->
+    <circle cx="1050" cy="60" r="190" fill="#32B3BF" opacity="0.10">
+      <animate attributeName="r" values="185;210;185" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="140" cy="280" r="160" fill="#C5A46D" opacity="0.07">
+      <animate attributeName="r" values="155;178;155" dur="9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Flowing Waves -->
+    <path fill="url(#waveGrad1)" d="M0,248 C240,210 460,295 720,252 C940,215 1080,275 1200,240 L1200,320 L0,320 Z">
+      <animate attributeName="d"
+        values="M0,248 C240,210 460,295 720,252 C940,215 1080,275 1200,240 L1200,320 L0,320 Z;
+                M0,262 C260,290 480,215 740,258 C960,295 1090,222 1200,255 L1200,320 L0,320 Z;
+                M0,248 C240,210 460,295 720,252 C940,215 1080,275 1200,240 L1200,320 L0,320 Z"
+        dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path fill="url(#waveGrad2)" d="M0,274 C300,305 560,242 860,276 C1030,294 1120,256 1200,272 L1200,320 L0,320 Z">
+      <animate attributeName="d"
+        values="M0,274 C300,305 560,242 860,276 C1030,294 1120,256 1200,272 L1200,320 L0,320 Z;
+                M0,262 C280,236 580,298 850,260 C1020,238 1130,288 1200,266 L1200,320 L0,320 Z;
+                M0,274 C300,305 560,242 860,276 C1030,294 1120,256 1200,272 L1200,320 L0,320 Z"
+        dur="11s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Stylized CC Brand Emblem (Left) -->
+    <g transform="translate(88, 92)">
+      <rect x="-18" y="-18" width="142" height="142" rx="28" fill="#FFFFFF" opacity="0.96"/>
+      <!-- First C -->
+      <path d="M55,22 A33,33 0 1,0 55,88" fill="none" stroke="url(#ccGrad)" stroke-width="13" stroke-linecap="round"/>
+      <!-- Second C -->
+      <path d="M78,22 A33,33 0 1,0 78,88" fill="none" stroke="#0A5463" stroke-width="13" stroke-linecap="round"/>
+      <!-- Floating Clean Bubbles -->
+      <circle cx="94" cy="14" r="6.5" fill="#32B3BF">
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="107" cy="27" r="4.5" fill="#40C7CE">
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="106" cy="8" r="3.2" fill="#C5A46D">
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Live Status Pill -->
+    <g transform="translate(260, 62)">
+      <rect width="298" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#40C7CE" stroke-opacity="0.45"/>
+      <circle cx="18" cy="14" r="4.5" fill="#6EE7B7">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="18.5" fill="#E2F7F9" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">
+        SLOVENIA B2B CLEANING PLATFORM
+      </text>
+    </g>
+
+    <!-- Main Brand Title -->
+    <text x="260" y="142" fill="#FFFFFF" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">
+      CLAVIRO CLEANING
+    </text>
+
+    <!-- Animated Gold/Teal Accent Line -->
+    <rect x="260" y="156" width="520" height="3" rx="1.5" fill="url(#goldLine)"/>
+
+    <!-- Subtitle -->
+    <text x="260" y="190" fill="#D1F4F7" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">
+      Hotel Housekeeping &#8226; Commercial Cleaning &#8226; B2B Subcontracting
+    </text>
+
+    <!-- Slovenian Tagline -->
+    <text x="260" y="218" fill="#F5EEDC" fill-opacity="0.92" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+      Profesionalno &#269;i&#353;&#269;enje hotelov, sobarice za hotele, podizvajalske storitve in poslovni prostori po Sloveniji
+    </text>
+
+    <!-- Feature Chips Row -->
+    <g transform="translate(260, 240)">
+      <rect width="142" height="28" rx="6" fill="#073842" fill-opacity="0.72" stroke="#40C7CE" stroke-opacity="0.35"/>
+      <text x="71" y="18.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">React 18 + Vite 5</text>
+
+      <rect x="154" width="136" height="28" rx="6" fill="#073842" fill-opacity="0.72" stroke="#40C7CE" stroke-opacity="0.35"/>
+      <text x="222" y="18.5" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">Core PHP 8 + SMTP</text>
+
+      <rect x="302" width="144" height="28" rx="6" fill="#073842" fill-opacity="0.72" stroke="#C5A46D" stroke-opacity="0.55"/>
+      <text x="374" y="18.5" text-anchor="middle" fill="#F5EEDC" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">14 B2B SEO Routes</text>
+
+      <rect x="458" width="150" height="28" rx="6" fill="#073842" fill-opacity="0.72" stroke="#6EE7B7" stroke-opacity="0.45"/>
+      <text x="533" y="18.5" text-anchor="middle" fill="#A7F3D0" font-family="Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">JSON-LD + reCAPTCHA</text>
+    </g>
+
+    <!-- Right Floating Decorative Sparkles -->
+    <g fill="#C5A46D" opacity="0.85">
+      <path d="M1110,68 L1113,77 L1122,80 L1113,83 L1110,92 L1107,83 L1098,80 L1107,77 Z">
+        <animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1045,112 L1047,118 L1053,120 L1047,122 L1045,128 L1043,122 L1037,120 L1043,118 Z" fill="#40C7CE">
+        <animate attributeName="opacity" values="0.3;1;0.3" dur="3.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Border Frame -->
+    <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#40C7CE" stroke-opacity="0.30" stroke-width="1.5"/>
+  </g>
+</svg>
