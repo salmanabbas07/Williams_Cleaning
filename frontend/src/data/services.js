@@ -4,7 +4,8 @@ export const servicesData = [
     slug: 'hotel-housekeeping',
     title: 'Hotelsko gospodinjstvo',
     image: '/images/hotel housekeeping.webp',
-    description: 'Celovita priprava sob, menjava posteljnine in razkuževanje kopalnic, prilagojeno hotelom in letoviščem z vsakodnevno menjavo gostov.',
+    imageAlt: 'Hotelsko čiščenje in sobarice za hotele — priprava hotelskih sob Claviro Cleaning',
+    description: 'Celovito čiščenje hotelov, priprava sob, menjava posteljnine in razkuževanje kopalnic za hotele in letovišča z vsakodnevno menjavo gostov.',
     features: [
       'Dnevno čiščenje sob in kopalnic',
       'Priprava postelj in menjava perila',
@@ -12,7 +13,7 @@ export const servicesData = [
     ],
     aspectRatio: '16/10',
     subtitle: 'Celovita oskrba hotelskih sob, perila in javnih prostorov za brezhibno izkušnjo vaših gostov.',
-    intro: 'Vrhunsko hotelsko gospodinjstvo je temelj ugleda vsakega hotela. Claviro Cleaning zagotavlja strokovno usposobljene sobarice, nadzornike in podporno osebje, ki delujejo po najvišjih evropskih higienskih standardih. Naše ekipe prevzamejo celotno skrb za čistočo in pripravo sob, kar vam omogoča, da se popolnoma posvetite gostoljubju.',
+    intro: 'Vrhunsko hotelsko čiščenje je temelj ugleda vsakega hotela. Claviro Cleaning zagotavlja strokovno usposobljene hotelske sobarice, nadzornike in podporno osebje, ki delujejo po najvišjih evropskih higienskih standardih. Z zunanjim izvajanjem čiščenja prevzamemo celotno skrb za pripravo sob, kar vam omogoča, da se popolnoma posvetite gostoljubju.',
     perfectFor: [
       'Mestni in butični hoteli',
       'Poslovni hoteli z visoko frekvenco nočitev',
@@ -62,7 +63,8 @@ export const servicesData = [
     slug: 'seasonal-housekeeping-teams',
     title: 'Sezonske ekipe za čiščenje',
     image: '/images/Seasonal cleaning teams.webp',
-    description: 'Prilagodljive čistilne ekipe v obdobjih visoke turistične sezone, ki hotelskim obratom pomagajo obvladovati konice prijav in menjav.',
+    imageAlt: 'Sezonske ekipe za hotelsko čiščenje in zagotavljanje sobaric v visoki turistični sezoni',
+    description: 'Prilagodljive čistilne ekipe v obdobjih visoke turistične sezone, ki hotelom pomagajo obvladovati konice prijav in menjav.',
     features: [
       'Prilagodljiva sezonska kadrovska podpora',
       'Hitra priprava sob med menjavami',
@@ -120,15 +122,16 @@ export const servicesData = [
     slug: 'temporary-housekeeping-support',
     title: 'Začasna podpora gospodinjstvu',
     image: '/images/Temporary household support.webp',
-    description: 'Zanesljiva kratkoročna in redna podpora za bivalne enote, apartmaje ter počitniške namestitve, ki potrebujejo zanesljivo tekočo oskrbo.',
+    imageAlt: 'Čiščenje apartmajev in turističnih nastanitev ob menjavi gostov — Claviro Cleaning',
+    description: 'Zanesljiva podpora za apartmaje, hotele in turistične nastanitve, ki potrebujejo hitro in redno tekočo oskrbo.',
     features: [
-      'Splošna nega in čiščenje bivalnih površin',
+      'Priprava sob in čiščenje apartmajev',
       'Vzdrževanje kuhinj in skupnih prostorov',
-      'Priprava prostorov ob menjavi najemnikov'
+      'Hitra priprava ob menjavi gostov'
     ],
     aspectRatio: '16/10',
-    subtitle: 'Zanesljiva operativna pomoč ob kadrovskih izpadih, bolniških odsotnostih in nenadnih konicah.',
-    intro: 'Nenačrtovane odsotnosti osebja, nepričakovani dogodki ali nenaden porast rezervacij lahko hitro ogrozijo delovanje nastanitvenega obrata. Claviro Cleaning vam ponuja zanesljivo kratkoročno in projektno podporo za nemoteno tekoče vzdrževanje bivalnih enot, apartmajev in hotelskih sob.',
+    subtitle: 'Zanesljiva operativna pomoč ob kadrovskih izpadih, bolniških odsotnostih in menjavah gostov v turističnih nastanitvah.',
+    intro: 'Nenačrtovane odsotnosti osebja, nepričakovani dogodki ali nenaden porast rezervacij lahko hitro ogrozijo delovanje nastanitvenega obrata. Claviro Cleaning ponuja zanesljivo kratkoročno podporo ter profesionalno čiščenje apartmajev in turističnih nastanitev za nemoteno tekoče vzdrževanje.',
     perfectFor: [
       'Kratkoročne bolniške odsotnosti in dopusti rednega kadra',
       'Nenadni prihodi večjih skupin ali podaljšanja bivanja',
@@ -176,15 +179,16 @@ export const servicesData = [
     slug: 'flexible-subcontracting',
     title: 'Prilagodljivo podizvajanje',
     image: '/images/Flexible subcontracting.webp',
-    description: 'Zanesljive B2B podizvajalske rešitve za dopolnitev vaših obstoječih ekip ob pomanjkanju kadra in povečanem obsegu dela.',
+    imageAlt: 'Podizvajalec za čiščenje in B2B podizvajalske storitve čiščenja za podjetja in hotele',
+    description: 'Zanesljiv podizvajalec za čiščenje in B2B podizvajalske storitve čiščenja za dopolnitev vaših ekip ob povečanem obsegu dela.',
     features: [
       'Usklajeno vključevanje v vaše procese',
       'Zanesljiva okrepitev delovne ekipe',
       'Pregledni in jasni dogovori o sodelovanju'
     ],
     aspectRatio: '16/10',
-    subtitle: 'Strateško B2B podizvajanje za optimizacijo stroškov in celovito rešitev pomanjkanja delovne sile.',
-    intro: 'Pomanjkanje kakovostnega kadra je eden največjih izzivov sodobnega hotelirstva. Kot vaš zaupanja vreden podizvajalec Claviro Cleaning prevzame celotno operativno izvedbo in upravljanje storitev čiščenja. S tem zmanjšate tveganja zaposlovanja ter optimizirate operativne stroške poslovanja.',
+    subtitle: 'Strateške B2B podizvajalske storitve čiščenja za optimizacijo stroškov in zunanje izvajanje čiščenja.',
+    intro: 'Pomanjkanje kakovostnega kadra je eden največjih izzivov sodobnega hotelirstva in upravljanja objektov. Kot vaš zanesljiv podizvajalec za čiščenje Claviro Cleaning prevzame operativno izvedbo ter zunanje izvajanje čiščenja za hotele, poslovne objekte in čistilna podjetja.',
     perfectFor: [
       'Srednje in velike hotelske verige',
       'Turistična letovišča in apartmajska naselja',
@@ -232,15 +236,16 @@ export const servicesData = [
     slug: 'business-and-office-cleaning',
     title: 'Poslovno in pisarniško čiščenje',
     image: '/images/Business and office cleaning.webp',
-    description: 'Redno vzdrževanje poslovnih prostorov, pisarn in skupnih delovnih površin za urejeno, sveže in prijetno delovno okolje.',
+    imageAlt: 'Čiščenje poslovnih prostorov in profesionalno čiščenje podjetij ter pisarn Claviro Cleaning',
+    description: 'Redno pogodbeno čiščenje poslovnih prostorov, pisarn in skupnih delovnih površin za urejeno in zdravo delovno okolje.',
     features: [
       'Čiščenje delovnih miz, tal in skupnih prostorov',
       'Razkuževanje sanitarij in oskrba z materiali',
       'Prilagodljiv urnik izven delovnega časa'
     ],
     aspectRatio: '16/10',
-    subtitle: 'Redno vzdrževanje poslovnih prostorov, pisarn in objektov za urejeno, zdravo in reprezentativno delovno okolje.',
-    intro: 'Čisti in urejeni delovni prostori neposredno vplivajo na dobro počutje zaposlenih ter profesionalen prvi vtis vaših poslovnih partnerjev. Claviro Cleaning ponuja prilagojene urnike čiščenja poslovnih stavb, pisarn in komercialnih prostorov zunaj vašega delovnega časa, s čimer zagotavljamo nemoten potek vašega poslovanja.',
+    subtitle: 'Redno pogodbeno čiščenje poslovnih prostorov, pisarn in objektov za urejeno, zdravo in reprezentativno delovno okolje.',
+    intro: 'Čisti in urejeni poslovni prostori neposredno vplivajo na dobro počutje zaposlenih ter profesionalen prvi vtis vaših poslovnih partnerjev. Claviro Cleaning ponuja prilagojeno čiščenje poslovnih prostorov in profesionalno čiščenje podjetij zunaj vašega delovnega časa, brez motenja delovnih procesov.',
     perfectFor: [
       'Poslovne stavbe in sedeži podjetij',
       'Odvetniške, finančne, računovodske in svetovalne pisarne',
@@ -287,6 +292,7 @@ export const servicesData = [
     slug: 'specialized-and-deep-cleaning',
     title: 'Specialno in globinsko čiščenje',
     image: '/images/Special and deep cleaning.webp',
+    imageAlt: 'Specialno in globinsko strojno čiščenje hotelov in poslovnih prostorov Claviro Cleaning',
     description: 'Temeljito, celovito čiščenje ob sezonskih odprtjih, po prenovah ali gradbenih delih ter občasno intenzivno razkuževanje površin.',
     features: [
       'Dezinfekcija pogosto dotikanih površin',

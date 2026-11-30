@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   Sparkles,
   ArrowRight,
@@ -65,12 +66,38 @@ export default function Home() {
     }
   ];
 
+  const homeSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        name: 'Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov v Sloveniji',
+        url: 'https://www.williamscleaning.si/',
+        description:
+          'Claviro Cleaning zagotavlja profesionalno čiščenje hotelov, sobarice za hotele, podizvajalske storitve čiščenja in čiščenje poslovnih prostorov po vsej Sloveniji.',
+        inLanguage: 'sl'
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="home-page">
       <SEO
-        title="Claviro Cleaning | Hotelsko gospodinjstvo in čiščenje"
-        description="Claviro Cleaning ponuja profesionalno hotelsko gospodinjstvo, zanesljive ekipe za čiščenje hotelov ter vrhunsko poslovno čiščenje po vsej Sloveniji."
+        title="Claviro Cleaning | Čiščenje hotelov in poslovnih prostorov v Sloveniji"
+        description="Claviro Cleaning zagotavlja profesionalno čiščenje hotelov, sobarice za hotele, podizvajalske storitve čiščenja in čiščenje poslovnih prostorov po vsej Sloveniji."
         canonical="https://www.williamscleaning.si/"
+        schemaJson={homeSchema}
       />
 
       {/* 1. HERO BANNER CAROUSEL */}
@@ -85,7 +112,7 @@ export default function Home() {
               <div className="about-main-img-card">
                 <ImagePlaceholder
                   src="/images/about_image.webp"
-                  alt="Claviro Cleaning — Profesionalne ekipe za hotelsko in poslovno čiščenje"
+                  alt="Zaposlena v ekipi Claviro Cleaning pri strojnem čiščenju tal v poslovnem objektu"
                   aspectRatio="aspect-[4/5]"
                   rounded="rounded-2xl"
                   label="Glavna predstavitvena slika podjetja"
@@ -105,15 +132,15 @@ export default function Home() {
               </h2>
 
               <p className="about-desc-primary">
-                Pri Claviro Cleaning verjamemo, da je čisto okolje temelj zdravja, produktivnosti in miru. Smo zaupanja vreden ponudnik, specializiran za profesionalno čiščenje, celovito hotelsko gospodinjstvo ter vrhunsko poslovno čiščenje, prilagojeno edinstvenim potrebam hotelskih, poslovnih in komercialnih naročnikov po vsej Sloveniji.
+                Pri Claviro Cleaning verjamemo, da je čisto okolje temelj zdravja, produktivnosti in miru. Smo zaupanja vreden B2B ponudnik, specializiran za <Link to="/ciscenje-hotelov-ljubljana" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje hotelov</Link>, zagotavljanje <Link to="/sobarice-za-hotele" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">sobaric za hotele</Link> ter redno <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje poslovnih prostorov</Link> po vsej Sloveniji.
               </p>
 
               <p className="about-desc-secondary">
-                Ne glede na to, ali gre za vsakodnevno hotelsko čiščenje in pripravo sob, vzdrževanje higienskih pisarniških delovnih prostorov ali generalno čiščenje hotelov in poslovnih stavb — naše strokovne čistilne storitve poskrbijo za vsak kotiček z najvišjo stopnjo natančnosti in diskretnosti.
+                Ne glede na to, ali gre za vsakodnevno <Link to="/ciscenje-hotelov-bled" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">hotelsko čiščenje</Link> in pripravo sob, pogodbeno vzdrževanje pisarn, <Link to="/ciscenje-apartmajev-bled" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje apartmajev</Link> ali <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">podizvajalske storitve čiščenja</Link> — naše strokovne ekipe poskrbijo za vsak objekt z najvišjo stopnjo natančnosti in diskretnosti.
               </p>
 
               <p className="about-desc-secondary">
-                Zavedamo se, da vsak objekt zahteva individualen pristop. Pred pričetkom sodelovanja natančno analiziramo vaše operativne potrebe, pripravimo prilagojen načrt vzdrževanja ter določimo natančne evropske higienske standarde kakovosti. Naše strokovne ekipe za hotelsko in poslovno čiščenje zagotavljajo 24/7 operativno podporo ter zanesljivo izvedbo del po celotni Sloveniji.
+                Zavedamo se, da vsak objekt zahteva individualen pristop. Pred pričetkom sodelovanja natančno analiziramo vaše operativne potrebe, pripravimo prilagojen načrt vzdrževanja ter določimo natančne evropske higienske standarde kakovosti. Naše ekipe za hotelsko gospodinjstvo in profesionalno čiščenje podjetij zagotavljajo 24/7 operativno podporo v Ljubljani, na Bledu, v <Link to="/ciscenje-hotelov-portoroz" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Portorožu</Link>, <Link to="/ciscenje-poslovnih-prostorov-maribor" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">Mariboru</Link> in drugod po Sloveniji.
               </p>
 
               {/* 4 Feature Bullet points with checkmarks */}
@@ -255,7 +282,7 @@ export default function Home() {
                   Sodelujte z nami
                 </h3>
                 <p className="mission-card-desc">
-                  Iščete zanesljivega partnerja za dolgoročno poslovno čiščenje ali sezonsko hotelsko čiščenje? Naša prilagodljiva kadrovska struktura ponuja takojšnjo rešitev za vaše objekte po vsej Sloveniji.
+                  Iščete zanesljivega partnerja za dolgoročno <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">pogodbeno čiščenje</Link>, <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">podizvajalske storitve čiščenja</Link> ali sezonsko hotelsko čiščenje? Naša prilagodljiva kadrovska struktura ponuja takojšnjo rešitev za vaše objekte po vsej Sloveniji.
                 </p>
               </div>
               <div className="mission-card-footer">

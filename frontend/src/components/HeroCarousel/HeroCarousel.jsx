@@ -24,6 +24,7 @@ const heroSlidesData = [
     image: '/images/bannerLP1.webp',
     imageMobile: '/images/bannerLP1-mobile.webp',
     imageDesktop: '/images/bannerLP1-desktop.webp',
+    imageAlt: 'Ekipa Claviro Cleaning pri profesionalnem čiščenju poslovnih prostorov in steklenih površin',
     width: 720,
     height: 720,
     imagePosition: 'center 20%',
@@ -45,6 +46,7 @@ const heroSlidesData = [
     image: '/images/bannerLP2.webp',
     imageMobile: '/images/bannerLP2-mobile.webp',
     imageDesktop: '/images/bannerLP2-desktop.webp',
+    imageAlt: 'Hotelska sobarica Claviro Cleaning pri pripravi in čiščenju hotelske sobe',
     width: 720,
     height: 538,
     imagePosition: 'center 30%',
@@ -66,6 +68,7 @@ const heroSlidesData = [
     image: '/images/bannerLP3.webp',
     imageMobile: '/images/bannerLP3-mobile.webp',
     imageDesktop: '/images/bannerLP3-desktop.webp',
+    imageAlt: 'Profesionalno čiščenje steklenih fasad poslovnih objektov v Ljubljani — Claviro Cleaning',
     width: 720,
     height: 1073,
     imagePosition: 'center 20%',
@@ -256,7 +259,7 @@ export default function HeroCarousel() {
                           />
                           <img
                             src={slide.imageMobile || slide.image}
-                            alt={slide.title}
+                            alt={slide.imageAlt || slide.title}
                             width={slide.width || 720}
                             height={slide.height || 720}
                             className="hero-slide-img"

@@ -21,7 +21,7 @@ export default function Footer() {
             <Link to="/" className="footer-brand-logo-card" aria-label="Domov - Claviro Cleaning hotelsko in poslovno čiščenje">
               <img
                 src="/images/footer_logo.webp"
-                alt="Claviro Cleaning — Vrhunske storitve čiščenja in hotelskega gospodinjstva"
+                alt="Claviro Cleaning — Storitve čiščenja hotelov in poslovnih prostorov"
                 className="footer-logo-img"
                 width="180"
                 height="68"
@@ -129,31 +129,31 @@ export default function Footer() {
             </h3>
             <ul className="footer-links-list">
               <li className="footer-link-item">
-                <Link to="/service/hotel-housekeeping">
+                <Link to="/storitve#hotel-housekeeping">
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#32B3BF]" />
                   <span>Hotelsko gospodinjstvo</span>
                 </Link>
               </li>
               <li className="footer-link-item">
-                <Link to="/service/seasonal-housekeeping-teams">
+                <Link to="/storitve#seasonal-housekeeping-teams">
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#32B3BF]" />
                   <span>Sezonske ekipe za čiščenje</span>
                 </Link>
               </li>
               <li className="footer-link-item">
-                <Link to="/service/temporary-housekeeping-support">
+                <Link to="/storitve#temporary-housekeeping-support">
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#32B3BF]" />
                   <span>Začasna podpora gospodinjstvu</span>
                 </Link>
               </li>
               <li className="footer-link-item">
-                <Link to="/service/flexible-subcontracting">
+                <Link to="/storitve#flexible-subcontracting">
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#32B3BF]" />
                   <span>Prilagodljivo podizvajanje</span>
                 </Link>
               </li>
               <li className="footer-link-item">
-                <Link to="/service/business-and-office-cleaning">
+                <Link to="/storitve#business-and-office-cleaning">
                   <ArrowUpRight className="w-3.5 h-3.5 text-[#32B3BF]" />
                   <span>Poslovno in pisarniško čiščenje</span>
                 </Link>

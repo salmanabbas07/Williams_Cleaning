@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import {
   Sparkles,
   CheckCircle2,
@@ -25,11 +26,11 @@ export default function About() {
       icon: Layers,
       title: 'Celovite rešitve',
       description:
-        'Od vsakodnevnega gospodinjstva do globinske obnove, nege preprog, čiščenja stekel in okolju prijaznega vzdrževanja vrtov — zagotavljamo popolne, celovite rešitve na enem mestu.',
+        'Od vsakodnevnega hotelskega gospodinjstva in zagotavljanja sobaric do globinske obnove, nege preprog ter čiščenja poslovnih prostorov in stekel — zagotavljamo celovite B2B rešitve na enem mestu.',
       bullets: [
-        'Vsakodnevno gospodinjstvo in tekoče vzdrževanje',
+        'Vsakodnevno hotelsko gospodinjstvo in tekoče vzdrževanje',
         'Globinska obnova, nega preprog in profesionalno čiščenje stekel',
-        'Okolju prijazno vzdrževanje vrtov in urejanje okolice'
+        'Pogodbeno čiščenje poslovnih prostorov in turističnih nastanitev'
       ]
     },
     {
@@ -67,12 +68,44 @@ export default function About() {
     }
   ];
 
+  const aboutSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'AboutPage',
+        name: 'O nas | Claviro Cleaning — Hotelsko čiščenje in zunanje izvajanje čiščenja',
+        url: 'https://www.williamscleaning.si/o-nas',
+        description:
+          'Spoznajte Claviro Cleaning — strokovnega partnerja za hotelsko čiščenje, zagotavljanje sobaric, pogodbeno čiščenje poslovnih prostorov in turističnih nastanitev.',
+        inLanguage: 'sl'
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'O nas',
+            item: 'https://www.williamscleaning.si/o-nas'
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="about-page">
       <SEO
-        title="O nas | Claviro Cleaning strokovno hotelsko čiščenje"
-        description="Spoznajte Claviro Cleaning — vaš zanesljiv partner za profesionalno hotelsko gospodinjstvo, poslovno čiščenje in vzdrževanje objektov po Sloveniji."
+        title="O nas | Claviro Cleaning — Hotelsko čiščenje in zunanje izvajanje čiščenja"
+        description="Spoznajte Claviro Cleaning — strokovnega partnerja za hotelsko čiščenje, zagotavljanje sobaric, pogodbeno čiščenje poslovnih prostorov in turističnih nastanitev."
         canonical="https://www.williamscleaning.si/o-nas"
+        schemaJson={aboutSchema}
       />
       {/* 1. Page Banner */}
       <PageBanner
@@ -112,17 +145,17 @@ export default function About() {
               </h2>
 
               <p className="text-[#46545A] text-base leading-relaxed mb-4">
-                Pri Claviro Cleaning verjamemo, da je čisto okolje temelj zdravja, produktivnosti in miru. Smo ponudnik profesionalnih rešitev za čiščenje, predan zagotavljanju vrhunskih storitev, prilagojenih edinstvenim potrebam stanovanjskih, poslovnih in komercialnih naročnikov.
+                Pri Claviro Cleaning verjamemo, da je čisto okolje temelj zdravja, produktivnosti in miru. Smo B2B ponudnik rešitev za <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">zunanje izvajanje čiščenja</Link>, predan zagotavljanju vrhunskih storitev za hotelske, turistične, poslovne in komercialne naročnike.
               </p>
 
               <p className="text-[#46545A] text-sm leading-relaxed mb-6">
-                Ne glede na to, ali gre za osvežitev vašega doma, vzdrževanje higienskega in navdihujočega pisarniškega delovnega prostora, vrhunsko oskrbo vrtov in urejanje okolice ali ponudbo globinskega čiščenja in vzdrževanja za hotele ter nastanitvene obrate — poskrbimo za vse. Naše strokovno znanje zajema vse vrste specializiranih storitev čiščenja, s čimer zagotavljamo, da vsak kotiček prejme skrb in pozornost, ki si jo zasluži.
+                Ne glede na to, ali gre za <Link to="/ciscenje-hotelov-ljubljana" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje hotelov</Link> in zagotavljanje <Link to="/sobarice-za-hotele" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">sobaric za hotele</Link>, redno <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje poslovnih prostorov</Link>, <Link to="/ciscenje-apartmajev-bled" className="underline decoration-[#168B9F]/35 underline-offset-2 hover:text-[#168B9F] transition-colors">čiščenje apartmajev in turističnih nastanitev</Link> ali podizvajalske projekte — poskrbimo za vse z natančnostjo in odgovornostjo.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-[#0A5463]">
                   <CheckCircle2 className="w-5 h-5 text-[#168B9F] shrink-0" />
-                  <span>Osvežitev domov in stanovanj</span>
+                  <span>Čiščenje apartmajev in nastanitev</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-[#0A5463]">
                   <CheckCircle2 className="w-5 h-5 text-[#168B9F] shrink-0" />
@@ -130,7 +163,7 @@ export default function About() {
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-[#0A5463]">
                   <CheckCircle2 className="w-5 h-5 text-[#168B9F] shrink-0" />
-                  <span>Vrhunska oskrba vrtov in urejanje okolice</span>
+                  <span>Zunanje in pogodbeno čiščenje podjetij</span>
                 </div>
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-[#0A5463]">
                   <CheckCircle2 className="w-5 h-5 text-[#168B9F] shrink-0" />

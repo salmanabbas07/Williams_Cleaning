@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import {
   CheckCircle2,
   ShieldCheck,
@@ -46,12 +46,55 @@ export default function Services() {
     }
   };
 
+  const servicesSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        name: activeService.title,
+        description: activeService.description,
+        url: 'https://www.williamscleaning.si/storitve',
+        provider: {
+          '@type': 'LocalBusiness',
+          name: 'Claviro Cleaning',
+          url: 'https://www.williamscleaning.si/'
+        },
+        areaServed: [
+          { '@type': 'Country', name: 'Slovenia' },
+          { '@type': 'City', name: 'Ljubljana' },
+          { '@type': 'City', name: 'Bled' },
+          { '@type': 'City', name: 'Portorož' },
+          { '@type': 'City', name: 'Maribor' }
+        ]
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Storitve',
+            item: 'https://www.williamscleaning.si/storitve'
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="services-page">
       <SEO
-        title="Storitve čiščenja | Claviro Cleaning hotelsko gospodinjstvo"
-        description="Celovite storitve čiščenja: hotelsko gospodinjstvo, sezonske ekipe, poslovno in pisarniško čiščenje ter globinsko vzdrževanje objektov po vsej Sloveniji."
+        title="Storitve | Čiščenje hotelov, sobarice in poslovno čiščenje — Claviro Cleaning"
+        description="Profesionalne B2B storitve: čiščenje hotelov, sobarice za hotele, podizvajalec za čiščenje, čiščenje poslovnih prostorov in turističnih nastanitev po Sloveniji."
         canonical="https://www.williamscleaning.si/storitve"
+        ogImageAlt={activeService.imageAlt || `${activeService.title} — Claviro Cleaning`}
+        schemaJson={servicesSchema}
       />
       {/* 1. Page Banner */}
       <PageBanner
@@ -67,12 +110,12 @@ export default function Services() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           
           {/* Left Column: Main Service Details */}
-          <main className="lg:col-span-8">
+          <div className="lg:col-span-8">
             {/* Featured Image */}
             <div className="service-detail-image-box mb-6 sm:mb-8">
               <img
                 src={activeService.image}
-                alt={`${activeService.title} — Profesionalne storitve Claviro Cleaning`}
+                alt={activeService.imageAlt || `${activeService.title} — Profesionalne storitve Claviro Cleaning`}
                 className="w-full h-auto max-h-[460px] object-cover rounded-2xl sm:rounded-3xl shadow-sm border border-[rgba(10,84,99,0.10)]"
               />
             </div>
@@ -83,9 +126,9 @@ export default function Services() {
                 <Sparkles className="w-3.5 h-3.5 text-[#C5A46D]" />
                 <span>Podroben pregled</span>
               </div>
-              <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0A5463] tracking-tight mb-4">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0A5463] tracking-tight mb-4">
                 {activeService.title}
-              </h1>
+              </h2>
               <p className="text-base sm:text-lg text-[#46545A] leading-relaxed">
                 {activeService.intro || activeService.description}
               </p>
@@ -94,10 +137,10 @@ export default function Services() {
             {/* Section: Primerno za (Perfect For) */}
             {activeService.perfectFor && activeService.perfectFor.length > 0 && (
               <div className="service-detail-section mb-10 pb-8 border-b border-[rgba(10,84,99,0.10)]">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#168B9F] inline-block" />
                   Primerno za
-                </h2>
+                </h3>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
                   {activeService.perfectFor.map((item, idx) => (
@@ -121,10 +164,10 @@ export default function Services() {
             {/* Section: Kaj vključujejo naše storitve (What Our Teams Include) */}
             {activeService.includes && activeService.includes.length > 0 && (
               <div className="service-detail-section mb-10 pb-8 border-b border-[rgba(10,84,99,0.10)]">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#168B9F] inline-block" />
                   Kaj vključujejo naše storitve
-                </h2>
+                </h3>
 
                 <ul className="space-y-3 mb-5">
                   {activeService.includes.map((inc, idx) => (
@@ -151,10 +194,10 @@ export default function Services() {
             {/* Section: Zakaj hoteli izberejo naše storitve (Why Hotels Choose Us) */}
             {activeService.whyChooseUs && activeService.whyChooseUs.length > 0 && (
               <div className="service-detail-section mb-10 pb-8 border-b border-[rgba(10,84,99,0.10)]">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#168B9F] inline-block" />
                   Zakaj hoteli izberejo naše storitve
-                </h2>
+                </h3>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
                   {activeService.whyChooseUs.map((reason, idx) => (
@@ -179,10 +222,10 @@ export default function Services() {
             {/* Section: Zagotovljene kadrovske kategorije (Staff Categories Provided) */}
             {activeService.staffCategories && activeService.staffCategories.length > 0 && (
               <div className="service-detail-section mb-10 pb-8 border-b border-[rgba(10,84,99,0.10)]">
-                <h2 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
+                <h3 className="text-xl sm:text-2xl font-bold text-[#0A5463] mb-4 flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#168B9F] inline-block" />
                   Zagotovljene kadrovske kategorije
-                </h2>
+                </h3>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
                   {activeService.staffCategories.map((cat, idx) => (
@@ -200,19 +243,19 @@ export default function Services() {
                 )}
               </div>
             )}
-          </main>
+          </div>
 
           {/* Right Column: Sticky Sidebar Menu & Quick Contact */}
           <aside className="lg:col-span-4 sticky top-28 space-y-6">
             
             {/* All Services Navigation Card */}
             <div className="bg-[#F8F4EB] rounded-2xl border border-[rgba(10,84,99,0.10)] p-5 sm:p-6 shadow-sm">
-              <h3 className="text-base sm:text-lg font-bold text-[#0A5463] mb-4 pb-3 border-b border-[rgba(10,84,99,0.10)] flex items-center justify-between">
+              <h2 className="text-base sm:text-lg font-bold text-[#0A5463] mb-4 pb-3 border-b border-[rgba(10,84,99,0.10)] flex items-center justify-between">
                 <span>Vse storitve</span>
                 <span className="text-xs font-semibold text-[#0A5463] bg-[#168B9F]/15 px-2.5 py-0.5 rounded-full">
                   {servicesData.length}
                 </span>
-              </h3>
+              </h2>
 
               <nav aria-label="Meni storitev" className="space-y-2">
                 {servicesData.map((s) => {
@@ -250,11 +293,16 @@ export default function Services() {
                 <span>Hitra ponudba v 24h</span>
               </div>
 
-              <h4 className="text-lg font-bold text-[#0A5463] mb-2">
+              <h3 className="text-lg font-bold text-[#0A5463] mb-2">
                 Potrebujete hotelsko osebje?
-              </h4>
+              </h3>
               <p className="text-xs text-[#46545A] leading-relaxed mb-5">
-                Stopite v stik z nami za neobvezujoč posvet in prilagojeno ponudbo za vaš objekt.
+                Stopite v stik z nami za posvet o storitvah:{' '}
+                <Link to="/ciscenje-hotelov-ljubljana" className="underline decoration-[#168B9F]/35 hover:text-[#168B9F]">čiščenje hotelov</Link>,{' '}
+                <Link to="/sobarice-za-hotele" className="underline decoration-[#168B9F]/35 hover:text-[#168B9F]">sobarice za hotele</Link>,{' '}
+                <Link to="/podizvajalec-za-ciscenje" className="underline decoration-[#168B9F]/35 hover:text-[#168B9F]">podizvajanje</Link>,{' '}
+                <Link to="/ciscenje-poslovnih-prostorov" className="underline decoration-[#168B9F]/35 hover:text-[#168B9F]">poslovni prostori</Link> ter{' '}
+                <Link to="/ciscenje-apartmajev-bled" className="underline decoration-[#168B9F]/35 hover:text-[#168B9F]">čiščenje apartmajev</Link>.
               </p>
 
               <div className="space-y-3 mb-6">

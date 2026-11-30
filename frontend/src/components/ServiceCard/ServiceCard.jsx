@@ -20,7 +20,7 @@ export default function ServiceCard({
   className = ''
 }) {
   const serviceSlug = slug || id;
-  const targetUrl = `/services#${serviceSlug}`;
+  const targetUrl = `/storitve#${serviceSlug}`;
 
   const handleButtonClick = (e) => {
     if (onSelect) {

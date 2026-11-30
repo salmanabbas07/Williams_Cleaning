@@ -12,7 +12,7 @@ export default function FAQ() {
   const faqs = [
     {
       q: 'Kakšne vrste storitev gospodinjstva ponujate?',
-      a: 'Zagotavljamo stalne, začasne in sezonske ekipe za hotele, letovišča in poslovne objekte — vključno z dnevnimi in globinskimi čiščenji sob, urejanjem kopalnic, skrbjo za posteljnino ter vzdrževanjem skupnih hotelskih prostorov pod vodstvom izkušenih nadzornikov.'
+      a: 'Zagotavljamo stalne, začasne in sezonske ekipe za čiščenje hotelov, apartmajev in poslovnih prostorov — vključno z dnevnimi in globinskimi čiščenji sob, zagotavljanjem sobaric za hotele, urejanjem kopalnic, skrbjo za posteljnino ter podizvajalskimi storitvami čiščenja pod vodstvom izkušenih nadzornikov.'
     },
     {
       q: 'Ali lahko zagotovite osebje v času glavne sezone?',
@@ -28,7 +28,7 @@ export default function FAQ() {
     },
     {
       q: 'Katere lokacije pokrivate v Sloveniji in regiji?',
-      a: 'Naše storitve so na voljo po celotni Sloveniji ter po predhodnem dogovoru tudi v obmejnih turističnih regijah.'
+      a: 'Naše storitve za hotele, podjetja in turistične nastanitve izvajamo po celotni Sloveniji, vključno z Ljubljano, Bledom, Kranjsko Goro, Bohinjem, Koprom, Portorožem, Piranom, Mariborom, Celjem in Kranjem, po dogovoru pa tudi v obmejnih turističnih regijah.'
     },
     {
       q: 'Kako poteka izbira in usposabljanje vašega kadra?',
@@ -36,7 +36,7 @@ export default function FAQ() {
     },
     {
       q: 'Ali ponujate tudi čiščenje poslovnih in pisarniških prostorov?',
-      a: 'Da, poleg hotelskih storitev ponujamo celovito redno in periodično vzdrževanje poslovnih zgradb, pisarn ter salonov.'
+      a: 'Da, poleg hotelskega čiščenja in podizvajalskih storitev ponujamo celovito pogodbeno čiščenje poslovnih prostorov, pisarn ter poslovnih objektov za podjetja.'
     },
     {
       q: 'Kakšen nadzor kakovosti uporabljate za zagotavljanje konsistence?',
@@ -50,22 +50,43 @@ export default function FAQ() {
 
   const faqSchema = {
     '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.a
+    '@graph': [
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.a
+          }
+        }))
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Pogosta vprašanja',
+            item: 'https://www.williamscleaning.si/pogosta-vprasanja'
+          }
+        ]
       }
-    }))
+    ]
   };
 
   return (
     <div className="faq-page">
       <SEO
-        title="Pogosta vprašanja | Claviro Cleaning čiščenje"
-        description="Poiščite odgovore na pogosta vprašanja o hotelskem gospodinjstvu, odzivnem času, standardih kakovosti in najemu ekip za čiščenje pri Claviro Cleaning."
+        title="Pogosta vprašanja | Čiščenje hotelov in poslovno čiščenje — Claviro"
+        description="Odgovori na vprašanja o čiščenju hotelov, zagotavljanju sobaric, podizvajalcu za čiščenje in pogodbenem čiščenju poslovnih prostorov v Sloveniji."
         canonical="https://www.williamscleaning.si/pogosta-vprasanja"
         schemaJson={faqSchema}
       />

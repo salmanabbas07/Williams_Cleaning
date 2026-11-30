@@ -16,12 +16,44 @@ export default function Blog() {
     ? blogPostsData
     : blogPostsData.filter(post => post.category === selectedCategory);
 
+  const blogSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        name: 'Blog in nasveti | Hotelsko čiščenje, podizvajanje in poslovni prostori',
+        url: 'https://www.williamscleaning.si/blog',
+        description:
+          'Strokovni članki Claviro Cleaning o čiščenju hotelov, organizaciji sobaric v sezoni, podizvajalcih za čiščenje in vzdrževanju poslovnih ter turističnih objektov.',
+        inLanguage: 'sl'
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Blog',
+            item: 'https://www.williamscleaning.si/blog'
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="blog-page">
       <SEO
-        title="Blog in novice | Claviro Cleaning hotelsko čiščenje"
-        description="Preberite strokovne članke in nasvete o hotelskem gospodinjstvu, optimizaciji čiščenja, higienskih standardih in učinkovitem vodenju ekip v turizmu."
+        title="Blog in nasveti | Hotelsko čiščenje, podizvajanje in poslovni prostori"
+        description="Strokovni članki Claviro Cleaning o čiščenju hotelov, organizaciji sobaric v sezoni, podizvajalcih za čiščenje in vzdrževanju poslovnih ter turističnih objektov."
         canonical="https://www.williamscleaning.si/blog"
+        schemaJson={blogSchema}
       />
       <PageBanner
         title="Blog in novice"

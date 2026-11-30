@@ -42,12 +42,44 @@ export default function Contact() {
     }
   ];
 
+  const contactSchema = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'ContactPage',
+        name: 'Kontakt Ljubljana | Povpraševanje za čiščenje hotelov in podjetij — Claviro',
+        url: 'https://www.williamscleaning.si/kontakt',
+        description:
+          'Kontaktirajte Claviro Cleaning (Kotnikova ulica 28, 1000 Ljubljana) za čiščenje hotelov, poslovnih prostorov, sobarice ali podizvajalsko sodelovanje.',
+        inLanguage: 'sl'
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Domov',
+            item: 'https://www.williamscleaning.si/'
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Kontakt',
+            item: 'https://www.williamscleaning.si/kontakt'
+          }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="contact-page">
       <SEO
-        title="Kontakt | Claviro Cleaning čiščenje Ljubljana"
-        description="Stopite v stik s Claviro Cleaning za ponudbo hotelskega gospodinjstva in poslovnega čiščenja: +386 69 803 622, Kotnikova ulica 28, 1000 Ljubljana."
+        title="Kontakt Ljubljana | Povpraševanje za čiščenje hotelov in podjetij — Claviro"
+        description="Kontaktirajte Claviro Cleaning (Kotnikova ulica 28, 1000 Ljubljana) za čiščenje hotelov, poslovnih prostorov, sobarice ali podizvajalsko sodelovanje: +386 69 803 622."
         canonical="https://www.williamscleaning.si/kontakt"
+        schemaJson={contactSchema}
       />
       {/* 1. Page Banner */}
       <PageBanner
@@ -60,6 +92,7 @@ export default function Contact() {
       {/* 2. Contact Info Cards */}
       <section className="py-10 sm:py-12 bg-[var(--website-bg)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="sr-only">Kontaktni podatki podjetja Claviro Cleaning</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {contactDetails.map((item, index) => {
               const IconComp = item.icon;
