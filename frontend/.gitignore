@@ -23,13 +23,15 @@ dist-ssr
 *.sln
 *.sw?
 
-# Private SEO Documentation & Reports
+# Private SEO Documentation, Drafts & Reports
 /SEO-Documentation/
 /SEO-Report.pdf
 /Website-SEO-Report.pdf
 /Complete-Website-SEO-Documentation.pdf
 /Complete_Website_and_SEO_Documentation_Report.pdf
 *.pdf
+update_today.html
+public/images/original_backup/
 
 # Temporary Reports & Audit Outputs
 /seo-temp/

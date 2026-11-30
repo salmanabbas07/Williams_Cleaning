@@ -29,13 +29,22 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Private SEO Documentation & Reports
+# Private SEO Documentation, Drafts & Reports
 /SEO-Documentation/
 /SEO-Report.pdf
 /Website-SEO-Report.pdf
 /Complete-Website-SEO-Documentation.pdf
 /Complete_Website_and_SEO_Documentation_Report.pdf
 *.pdf
+SEO_IMPLEMENTATION_PRD.md
+SEO_IMPLEMENTATION_REPORT_EN_SI.md
+content-drafts/
+update_today.html
+frontend/update_today.html
+
+# Uncompressed Backup Images & Runtime Cache
+frontend/public/images/original_backup/
+backend/storage/cache/*.json
 
 # Temporary Reports & Audit Outputs
 /seo-temp/

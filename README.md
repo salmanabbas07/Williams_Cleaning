@@ -89,17 +89,6 @@ All public URLs follow a strict canonical structure (`https://www.williamscleani
 | `/ciscenje-hotelov-portoroz` | `čiščenje hotelov Portorož` | Coastal hotels & seasonal resorts in Portorož, Piran & Koper |
 | `/ciscenje-poslovnih-prostorov-maribor` | `čiščenje poslovnih prostorov Maribor` | Contractual commercial & office cleaning in Maribor & Celje |
 
-<details>
-<summary><b>📄 Related SEO Documentation & Content Drafts in This Repository</b></summary>
-
-- [SEO_IMPLEMENTATION_PRD.md](SEO_IMPLEMENTATION_PRD.md) — Complete 13-section SEO implementation specification & PDF audit checklist.
-- [SEO_IMPLEMENTATION_REPORT_EN_SI.md](SEO_IMPLEMENTATION_REPORT_EN_SI.md) — Bilingual English & Slovenian technical implementation report.
-- [frontend/update_today.pdf](frontend/update_today.pdf) — Printable A4 executive summary for management (EN & SL).
-- [content-drafts/BLOG_CONTENT_DRAFTS_SI.md](content-drafts/BLOG_CONTENT_DRAFTS_SI.md) — 4 full Week 1–4 Slovenian B2B blog articles + 20 editorial outlines *(drafts awaiting approval)*.
-- [content-drafts/SOCIAL_MEDIA_DRAFTS_SI.md](content-drafts/SOCIAL_MEDIA_DRAFTS_SI.md) — 12 Slovenian LinkedIn/Facebook/Instagram drafts, 4-week schedule & hashtags *(drafts awaiting approval)*.
-
-</details>
-
 ---
 
 ## 📁 Project Structure
@@ -107,9 +96,6 @@ All public URLs follow a strict canonical structure (`https://www.williamscleani
 ```text
 cleanup/
 ├── .github/assets/                   # Animated SVG header & footer assets for README
-├── content-drafts/                   # Approved-pending Slovenian blog & social drafts (.md)
-├── SEO_IMPLEMENTATION_PRD.md         # Master SEO implementation PRD
-├── SEO_IMPLEMENTATION_REPORT_EN_SI.md# Bilingual English & Slovenian SEO audit report
 ├── vercel.json                       # Vercel SPA rewrite configuration
 ├── package.json                      # Root build script (`npm run build`)
 │
@@ -129,8 +115,7 @@ cleanup/
 │   │   ├── index.css                 # Centralized CSS tokens (--website-bg) & Tailwind
 │   │   └── main.jsx                  # React DOM entry point
 │   ├── index.html                    # Head metadata, @graph JSON-LD & crawler fallback
-│   ├── vite.config.js                # Vite build & manual chunking configuration
-│   └── update_today.pdf              # Printable bilingual executive SEO report
+│   └── vite.config.js                # Vite build & manual chunking configuration
 │
 └── backend/                          # Core PHP 8.x REST API Service (No Composer needed)
     ├── config/                       # .env loader, CORS, rate-limit & SMTP config
